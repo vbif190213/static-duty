@@ -1,0 +1,11 @@
+{
+  "fullscreen": false,
+  "far_plane": 150,
+  "fov": 85,
+  "sens": 1.0,
+  "invert_y": false,
+  "flicker": true,
+  "danger_overlay": true,
+  "brightness": "normal",
+  "show_controls": true
+}
